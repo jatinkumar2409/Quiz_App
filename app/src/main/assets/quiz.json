@@ -1,0 +1,64 @@
+{
+  "quiz": [
+    {
+      "id": 1,
+      "question": "Choose the correct sentence:",
+      "options": [
+        "She go to school every day.",
+        "She goes to school every day.",
+        "She going to school every day.",
+        "She gone to school every day."
+      ],
+      "answer": "She goes to school every day.",
+      "answerIndex": 1
+    },
+    {
+      "id": 2,
+      "question": "Identify the correct past tense form:",
+      "options": [
+        "He runned fast.",
+        "He runs fast.",
+        "He ran fast.",
+        "He running fast."
+      ],
+      "answer": "He ran fast.",
+      "answerIndex": 2
+    },
+    {
+      "id": 3,
+      "question": "Fill in the blank: She ___ a book right now.",
+      "options": [
+        "read",
+        "reads",
+        "is reading",
+        "reading"
+      ],
+      "answer": "is reading",
+      "answerIndex": 2
+    },
+    {
+      "id": 4,
+      "question": "Choose the correct article:",
+      "options": [
+        "a apple",
+        "an apple",
+        "the apple",
+        "apple"
+      ],
+      "answer": "an apple",
+      "answerIndex": 1
+    },
+    {
+      "id": 5,
+      "question": "Which sentence is grammatically correct?",
+      "options": [
+        "They has finished their work.",
+        "They have finished their work.",
+        "They having finished their work.",
+        "They have finish their work."
+      ],
+      "answer": "They have finished their work.",
+      "answerIndex": 1
+    }
+  ]
+}
