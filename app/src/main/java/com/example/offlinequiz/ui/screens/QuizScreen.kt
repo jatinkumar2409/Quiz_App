@@ -45,6 +45,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.offlinequiz.data.model.QuizQuestion
+import com.example.offlinequiz.ui.theme.Purple40
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -146,7 +147,9 @@ LazyColumn(modifier = Modifier.fillMaxWidth()) {
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(vertical = 6.dp)
+                .clip(CircleShape)
                 .background(backgroundColors[i], shape = MaterialTheme.shapes.medium)
+                .border(width = 1.dp , color = Purple40 , shape = CircleShape)
                 .clickable(
                     enabled = selectedOption == null
                 ) {
